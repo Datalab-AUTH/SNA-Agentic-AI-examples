@@ -38,13 +38,13 @@ agent = Agent(
         "from the Data and Web Science program at the Aristotle University of Thessaloniki. "
         "Always use your tools to look up course information; never invent courses."
     ),
-    # Way 1 to register tools: pass plain functions in the `tools` list.
+    # way 1 to register tools: pass plain functions in the `tools` list.
     tools=[list_courses, get_course],
 )
 
 
-# Way 2 to register tools: the @agent.tool_plain decorator.
-# ("plain" = the function does not need the run context; Example 03 shows @agent.tool.)
+# way 2 to register tools: the @agent.tool_plain decorator.
+# ("plain" = the function does not need the run context. Example 03 shows @agent.tool.)
 @agent.tool_plain
 def total_ects(course_codes: list[str]) -> float:
     """Add up the ECTS credits of the given courses. Use this instead of doing arithmetic yourself.

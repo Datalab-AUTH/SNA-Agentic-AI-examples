@@ -1,5 +1,5 @@
 """
-Example 05a - Agent delegation: an agent used as a tool
+Example 05a - An agent used as a tool
 ======================================================
 
 A "main" assistant talks to the student. When it needs course information it

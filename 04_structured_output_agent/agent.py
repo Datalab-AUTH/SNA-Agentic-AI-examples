@@ -45,8 +45,8 @@ course_agent = Agent(
 )
 
 
-# An OUTPUT VALIDATOR runs after the answer passed Pydantic validation.
-# Use it for checks a schema cannot express. Raise ModelRetry to make the LLM try again.
+# an OUTPUT VALIDATOR runs after the answer passed Pydantic validation.
+# use it for checks a schema cannot express. Raise ModelRetry to make the LLM try again.
 @course_agent.output_validator
 def only_real_courses(output: CourseList) -> CourseList:
     real_codes = {course["code"] for course in load_courses()}
@@ -66,7 +66,7 @@ if __name__ == "__main__":
     for course in answer.courses:
         print(f"  {course.code:<10} {course.title:<45} sem {course.semester}  {course.ects} ECTS")
 
-    # Because the answer is data, plain Python can work with it reliably:
+    # because the answer is data, plain Python can work with it reliably:
     print(f"\nTotal: {len(answer.courses)} courses, {sum(c.ects for c in answer.courses)} ECTS")
 
     print("\nAs JSON (e.g. to return from a web API):")

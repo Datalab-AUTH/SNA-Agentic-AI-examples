@@ -61,7 +61,6 @@ Each file starts with a short explanation. Read the code from top to bottom.
 | | `python 06_conversations/web_ui.py` | A browser chat UI at <http://127.0.0.1:7932> |
 | 07 Persistent sessions | `python 07_persistent_sessions/chat.py --user maria` | Conversations stored in PostgreSQL |
 | 08 Hooks | `python 08_hooks/agent.py` | Your own code before and after model requests, tool calls and runs |
-| 09 Testing | `pytest 09_testing -v` | Agent tests without an LLM (`TestModel`, `FunctionModel`) |
 
 ### Example 07: start PostgreSQL first
 

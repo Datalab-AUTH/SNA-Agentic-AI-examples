@@ -1,9 +1,9 @@
 """
-Example 05b - Programmatic hand-off: a pipeline of agents
+Example 05b - A pipeline of agents
 ========================================================
 
 Here YOUR Python code decides the order: agent 1 runs, its output is given to
-agent 2, and so on (like an assembly line). Nothing magic - just function calls.
+agent 2, and so on (like an assembly line).
 
   researcher  ->  has tools, collects the raw course data (free text)
   formatter   ->  no tools, turns that text into a validated CourseList
